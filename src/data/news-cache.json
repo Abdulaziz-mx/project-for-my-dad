@@ -1,0 +1,23 @@
+{
+  "source": "fallback",
+  "items": [
+    {
+      "id": 1,
+      "category": "Siyosat",
+      "title": "Oilaviy qadriyatlar haqida yangi qonun loyihasi",
+      "summary": "Mamlakatda oilaviy meros va tarixni saqlashga oid muhim qadamlar ko‘rilmoqda.",
+      "date": "2026-07-27",
+      "source": "Kun.uz",
+      "url": "https://kun.uz"
+    },
+    {
+      "id": 2,
+      "category": "Jamiyat",
+      "title": "Yangi oilaviy tadbirlar va madaniy festivallar",
+      "summary": "Respublika bo‘ylab oila uchun qulay va ma’naviy tadbirlar tashkil etilmoqda.",
+      "date": "2026-07-26",
+      "source": "Kun.uz",
+      "url": "https://kun.uz"
+    }
+  ]
+}

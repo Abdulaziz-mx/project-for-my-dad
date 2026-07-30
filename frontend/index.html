@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mening oilam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__topbar">
+          <div class="brand-block">
+            <p class="eyebrow">Oila yodgorliklari</p>
+            <h1>Mening oilam</h1>
+          </div>
+          <nav class="topnav" aria-label="Bolimlar">
+            <a href="/" data-link>Bosh sahifa</a>
+            <a href="/news" data-link>Yangiliklar</a>
+            <a href="/movies" data-link>Kinolar</a>
+          </nav>
+        </div>
+
+         
+        <div class="hero__panel" id="authPanel">
+          <form id="loginForm" class="auth-card">
+            <h2>Admin kirishi</h2>
+            <input id="username" placeholder="Login" required />
+            <input id="password" type="password" placeholder="Parol" required />
+            <button type="submit">Kirish</button>
+          </form>
+          <div id="adminPanel" class="auth-card hidden">
+            <h3>Admin paneli</h3>
+            <p id="adminWelcome">Salom</p>
+            <button id="logoutBtn">Chiqish</button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="homeView" class="view">
+          <div class="page-header">
+            <div>
+              <h2>Galereya</h2>
+           
+            </div>
+            <div class="search-panel">
+              <input id="searchInput" placeholder="Qidirish: Tug'ilgan kun, To'y, Oila" />
+              <div id="yearFilters" class="chip-row"></div>
+            </div>
+          </div>
+          <section id="homeGallery" class="gallery-grid"></section>
+          <section id="itemFormSection" class="form-section hidden">
+            <h2>Yangi element qo'shish</h2>
+            <form id="itemForm" class="item-form">
+              <input id="itemTitle" placeholder="Yil / mavzu" required />
+              <input id="itemLabel" placeholder="Marosim nomi" required />
+              <input id="itemLocation" placeholder="Joy" required />
+              <input id="itemDate" type="date" required />
+              <input id="itemImage" placeholder="Rasm URL" required />
+              <select id="itemType" required>
+                <option value="photo">Foto</option>
+                <option value="video">Video</option>
+              </select>
+              <button type="submit">Saqlash</button>
+            </form>
+          </section>
+        </section>
+
+        <section id="newsView" class="view hidden">
+          <div class="section-head">
+            <h2>Yangiliklar</h2>
+            <div id="newsSource" class="source-badge"></div>
+          </div>
+          <div id="newsList" class="news-grid"></div>
+        </section>
+
+        <section id="moviesView" class="view hidden">
+          <div class="section-head">
+            <h2>Kinolar</h2>
+            <div id="moviesSource" class="source-badge"></div>
+          </div>
+          <div id="moviesList" class="movies-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden">
+      <button id="lightboxClose" class="lightbox__close">×</button>
+      <img id="lightboxImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAawXN7PRHCax1y_BP4aPB9q5dP6MK81EVknHohhKq9w&s=10" alt="" />
+    </div>
+
+    <script src="https://unpkg.com/page/page.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

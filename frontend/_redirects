@@ -1,0 +1,3 @@
+/api/*    https://your-backend.example.com/:splat    200
+
+# Replace https://your-backend.example.com with your real backend URL.

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "2023",
+    "type": "photo",
+    "label": "Tug'ilgan kun",
+    "location": "Toshkent",
+    "date": "2023-05-14",
+    "image": "",
+    "viewed": true,
+    "viewedBy": "Siz"
+  },
+  {
+    "id": 2,
+    "title": "2024",
+    "type": "video",
+    "label": "Oila dam olish",
+    "location": "Buxoro",
+    "date": "2024-08-20",
+    "image": "",
+    "viewed": false,
+    "viewedBy": ""
+  },
+  {
+    "id": 3,
+    "title": "2025",
+    "type": "photo",
+    "label": "Marosim",
+    "location": "Samarqand",
+    "date": "2025-06-10",
+    "image": "",
+    "viewed": true,
+    "viewedBy": "Admin"
+  },
+  {
+    "id": 1785221151959,
+    "title": "2026",
+    "label": "Dubai tour",
+    "location": "Dubai",
+    "date": "2026-12-22",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqa-KZGYkFWKHoIN3U98KLp0SXUPc77QXYmtH9OI4zoA&s",
+    "type": "photo",
+    "viewed": true,
+    "viewedBy": "Siz"
+  },
+  {
+    "id": 1785222254020,
+    "title": "2032",
+    "label": "aaa",
+    "location": "Dubai",
+    "date": "12121-02-21",
+    "image": "data:image/webp;base64,UklGRlIKAABXRUJQVlA4IEYKAAAwMACdASqIAJwAPqFInksmJCKlJbMNEMAUCWkAFI301+cmgNfP+g8BuzH/Yd8e1/vjdsvGS+1+mdOA+9GMKPz0itJT1/04Hs1/cD0ST/P9uBUYgmpxMhcqAxWYEKcOPRiDB2l/WMRqGxPfT6rvXN90SSwTV/nDcfHj4Ofd7rSfOw8ExD2pcAJ4kXtA+cqH0TKN3KYWIMw07AiyajFy4b+P7gMSeifU2aVIOAYEGa41oNBSTNRrUd5z5ax3xKi+MGTLb5HyBhEpuNkqTRotFaTNsM9nD0HlGdRZpu5xAYG7B2H5oZVOPouxuLW5/ROqVyD7rJamLp9Eut8PXElfyqJCvKk89lz1z+Fi+oSl6Mg2d45/TCSUVGQzxNOxV/oVshkbBzkKuUk5OtJCC0MHSpNhHyUL1F4THR/S4AVP9D/7BZsfzzfXHRL0I9zg29f4jmv3g9eIiLUGaeClcg+5s6ijtLaa043P8PHNqGWEnIui2U2vCbTFumfpmTygNfY/D4SrJ1atP9uSc+AAAP76XgAuvRvMIKiMQX5NbqUzUuRdlw7HTDWqdThDtgcLjq8KWxvuZQDTNWTCBaI+nhyMKusuvpn6Jk8Su78O3pnibuh/ueHWm0y+CvYdxwZ42jLZlo1r8XqJPvs+8bcO0/g+cWpWqLz2OvdFsNGTVy3apajKEN1O8+nb6pL3Kku/umOaGZyv2un8SWOOpEzyqkIjJZeYVqMLuNTHGMrKV4ap/xXu9mRqSjIHTt0NjVP0b13J7IHHTkK8BWKbG5kdTWegJv99nqNylC+eIHa6GgYan2BRapfOo1NgEMi43I7sEyDXLm1CwRowoxW9vl3bpFR99K3qi8Em5NKkt0IFbZrFDxX/Rw7YL9sWv5yip7NrfNnqpjf8QRwcUhdhn3gDRJdkxV8x35K0MiUm82isP2Wt/ArI/TywQVba6Dpv4+tNCyZbPiv3CjJhI0Zu7tnMn",
+    "type": "photo",
+    "viewed": true,
+    "viewedBy": "Siz"
+  },
+  {
+    "id": 1785222270531,
+    "title": "2012",
+    "label": "aaa",
+    "location": "Los Angeles",
+    "date": "2322-03-23",
+    "image": "data:image/webp;base64,UklGRlIKAABXRUJQVlA4IEYKAAAwMACdASqIAJwAPqFInksmJCKlJbMNEMAUCWkAFI301+cmgNfP+g8BuzH/Yd8e1/vjdsvGS+1+mdOA+9GMKPz0itJT1/04Hs1/cD0ST/P9uBUYgmpxMhcqAxWYEKcOPRiDB2l/WMRqGxPfT6rvXN90SSwTV/nDcfHj4Ofd7rSfOw8ExD2pcAJ4kXtA+cqH0TKN3KYWIMw07AiyajFy4b+P7gMSeifU2aVIOAYEGa41oNBSTNRrUd5z5ax3xKi+MGTLb5HyBhEpuNkqTRotFaTNsM9nD0HlGdRZpu5xAYG7B2H5oZVOPouxuLW5/ROqVyD7rJamLp9Eut8PXElfyqJCvKk89lz1z+Fi+oSl6Mg2d45/TCSUVGQzxNOxV/oVshkbBzkKuUk5OtJCC0MHSpNhHyUL1F4THR/S4AVP9D/7BZsfzzfXHRL0I9zg29f4jmv3g9eIiLUGaeClcg+5s6ijtLaa043P8PHNqGWEnIui2U2vCbTFumfpmTygNfY/D4SrJ1atP9uSc+AAAP76XgAuvRvMIKiMQX5NbqUzUuRdlw7HTDWqdThDtgcLjq8KWxvuZQDTNWTCBaI+nhyMKusuvpn6Jk8Su78O3pnibuh/ueHWm0y+CvYdxwZ42jLZlo1r8XqJPvs+8bcO0/g+cWpWqLz2OvdFsNGTVy3apajKEN1O8+nb6pL3Kku/umOaGZyv2un8SWOOpEzyqkIjJZeYVqMLuNTHGMrKV4ap/xXu9mRqSjIHTt0NjVP0b13J7IHHTkK8BWKbG5kdTWegJv99nqNylC+eIHa6GgYan2BRapfOo1NgEMi43I7sEyDXLm1CwRowoxW9vl3bpFR99K3qi8Em5NKkt0IFbZrFDxX/Rw7YL9sWv5yip7NrfNnqpjf8QRwcUhdhn3gDRJdkxV8x35K0MiUm82isP2Wt/ArI/TywQVba6Dpv4+tNCyZbPiv3CjJhI0Zu7tnMn",
+    "type": "photo",
+    "viewed": true,
+    "viewedBy": "Siz"
+  }
+]
